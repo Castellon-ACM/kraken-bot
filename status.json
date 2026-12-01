@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T21:38:56+00:00",
+  "updated": "2026-12-01T02:59:13+00:00",
   "env": "live",
   "active": true,
   "trading": true,
   "halted_today": false,
-  "equity": 24.83,
-  "day_pnl": 0.1,
-  "total_pnl": 1.43,
+  "equity": 24.57,
+  "day_pnl": 0.0,
+  "total_pnl": 1.18,
   "initial_equity": 23.39,
   "positions": [
     {
@@ -14,8 +14,8 @@
       "side": "short",
       "size": 0.003,
       "entry": 2135.0,
-      "mark": 1639.487458638,
-      "pnl": 1.49,
+      "mark": 1686.00356369056,
+      "pnl": 1.35,
       "sl": 2343.5,
       "tp": null
     },
@@ -24,8 +24,8 @@
       "side": "short",
       "size": 0.0001,
       "entry": 70148.0,
-      "mark": 58806.54948842019,
-      "pnl": 1.13,
+      "mark": 60109.63519354568,
+      "pnl": 1.0,
       "sl": 74833.0,
       "tp": null
     }
@@ -65,6 +65,30 @@
     }
   ],
   "runs": [
+    {
+      "t": "2026-12-01T02:59:13+00:00",
+      "trading": true,
+      "items": [
+        {
+          "symbol": "BTC",
+          "price": 59548.0,
+          "trend": "bajista (media de 200 días: 73.696 $, a un +23.8 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (55076 – 75344)"
+        },
+        {
+          "symbol": "ETH",
+          "price": 1663.4,
+          "trend": "bajista (media de 200 días: 2.205 $, a un +32.5 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (1535 – 2134)"
+        }
+      ]
+    },
     {
       "t": "2026-11-30T21:38:55+00:00",
       "trading": true,
@@ -1190,30 +1214,6 @@
           "adx": null,
           "rsi": null,
           "decision": "Sin señal: el precio sigue dentro del rango de 20 días (1710 – 2448)"
-        }
-      ]
-    },
-    {
-      "t": "2026-11-17T20:43:20+00:00",
-      "trading": true,
-      "items": [
-        {
-          "symbol": "BTC",
-          "price": 64822.0,
-          "trend": "bajista (media de 200 días: 75.386 $, a un +16.3 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        },
-        {
-          "symbol": "ETH",
-          "price": 1818.7,
-          "trend": "bajista (media de 200 días: 2.267 $, a un +24.7 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
         }
       ]
     }
