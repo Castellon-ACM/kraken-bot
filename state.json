@@ -58,8 +58,32 @@
   ],
   "env": "live",
   "leverage_set": true,
-  "last_equity": 27.042054987510706,
+  "last_equity": 26.894274782537998,
   "runs": [
+    {
+      "t": "2026-12-05T10:27:39+00:00",
+      "trading": true,
+      "items": [
+        {
+          "symbol": "BTC",
+          "price": 45409.0,
+          "trend": "bajista (media de 200 días: 72.806 $, a un +60.3 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
+        },
+        {
+          "symbol": "ETH",
+          "price": 1413.0,
+          "trend": "bajista (media de 200 días: 2.172 $, a un +53.7 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
+        }
+      ]
+    },
     {
       "t": "2026-12-05T01:39:39+00:00",
       "trading": true,
@@ -1166,30 +1190,6 @@
     },
     {
       "t": "2026-11-19T18:34:17+00:00",
-      "trading": true,
-      "items": [
-        {
-          "symbol": "BTC",
-          "price": 62989.0,
-          "trend": "bajista (media de 200 días: 75.149 $, a un +19.3 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        },
-        {
-          "symbol": "ETH",
-          "price": 1775.0,
-          "trend": "bajista (media de 200 días: 2.256 $, a un +27.1 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        }
-      ]
-    },
-    {
-      "t": "2026-11-19T11:53:59+00:00",
       "trading": true,
       "items": [
         {
