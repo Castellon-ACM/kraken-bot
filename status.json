@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-06T23:58:17+00:00",
+  "updated": "2026-12-07T00:02:09+00:00",
   "env": "live",
   "active": true,
   "trading": true,
   "halted_today": false,
   "equity": 26.59,
-  "day_pnl": -0.67,
+  "day_pnl": -0.0,
   "total_pnl": 3.2,
   "initial_equity": 23.39,
   "positions": [],
@@ -52,6 +52,30 @@
     }
   ],
   "runs": [
+    {
+      "t": "2026-12-07T00:02:09+00:00",
+      "trading": true,
+      "items": [
+        {
+          "symbol": "BTC",
+          "price": 46386.0,
+          "trend": "bajista (media de 200 días: 72.280 $, a un +55.8 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (40777 – 65648)"
+        },
+        {
+          "symbol": "ETH",
+          "price": 1430.5,
+          "trend": "bajista (media de 200 días: 2.157 $, a un +50.8 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (1242 – 1865)"
+        }
+      ]
+    },
     {
       "t": "2026-12-06T23:58:17+00:00",
       "trading": true,
@@ -1158,30 +1182,6 @@
     },
     {
       "t": "2026-11-21T20:00:01+00:00",
-      "trading": true,
-      "items": [
-        {
-          "symbol": "BTC",
-          "price": 58817.0,
-          "trend": "bajista (media de 200 días: 74.881 $, a un +27.3 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        },
-        {
-          "symbol": "ETH",
-          "price": 1619.2,
-          "trend": "bajista (media de 200 días: 2.246 $, a un +38.7 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        }
-      ]
-    },
-    {
-      "t": "2026-11-21T12:56:13+00:00",
       "trading": true,
       "items": [
         {
