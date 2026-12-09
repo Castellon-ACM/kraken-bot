@@ -53,8 +53,32 @@
   ],
   "env": "live",
   "leverage_set": true,
-  "last_equity": 26.6565,
+  "last_equity": 26.6615,
   "runs": [
+    {
+      "t": "2026-12-09T18:45:46+00:00",
+      "trading": true,
+      "items": [
+        {
+          "symbol": "BTC",
+          "price": 47286.0,
+          "trend": "bajista (media de 200 días: 71.998 $, a un +52.3 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
+        },
+        {
+          "symbol": "ETH",
+          "price": 1428.1,
+          "trend": "bajista (media de 200 días: 2.152 $, a un +50.7 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
+        }
+      ]
+    },
     {
       "t": "2026-12-09T04:38:49+00:00",
       "trading": true,
@@ -1180,30 +1204,6 @@
           "adx": null,
           "rsi": null,
           "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        }
-      ]
-    },
-    {
-      "t": "2026-11-23T01:55:49+00:00",
-      "trading": true,
-      "items": [
-        {
-          "symbol": "BTC",
-          "price": 61169.0,
-          "trend": "bajista (media de 200 días: 74.574 $, a un +21.9 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (55076 – 81102)"
-        },
-        {
-          "symbol": "ETH",
-          "price": 1721.3,
-          "trend": "bajista (media de 200 días: 2.235 $, a un +29.8 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (1535 – 2448)"
         }
       ]
     }
