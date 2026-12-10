@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T18:45:47+00:00",
+  "updated": "2026-12-10T08:09:15+00:00",
   "env": "live",
   "active": true,
   "trading": true,
   "halted_today": false,
-  "equity": 26.66,
+  "equity": 26.65,
   "day_pnl": 0.0,
-  "total_pnl": 3.27,
+  "total_pnl": 3.26,
   "initial_equity": 23.39,
   "positions": [],
   "events": [
@@ -52,6 +52,30 @@
     }
   ],
   "runs": [
+    {
+      "t": "2026-12-10T08:09:15+00:00",
+      "trading": true,
+      "items": [
+        {
+          "symbol": "BTC",
+          "price": 50414.0,
+          "trend": "bajista (media de 200 días: 71.733 $, a un +42.3 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (40777 – 64532)"
+        },
+        {
+          "symbol": "ETH",
+          "price": 1509.6,
+          "trend": "bajista (media de 200 días: 2.145 $, a un +42.1 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (1242 – 1844)"
+        }
+      ]
+    },
     {
       "t": "2026-12-09T18:45:46+00:00",
       "trading": true,
@@ -1158,30 +1182,6 @@
     },
     {
       "t": "2026-11-23T08:26:31+00:00",
-      "trading": true,
-      "items": [
-        {
-          "symbol": "BTC",
-          "price": 61169.0,
-          "trend": "bajista (media de 200 días: 74.574 $, a un +21.9 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        },
-        {
-          "symbol": "ETH",
-          "price": 1721.3,
-          "trend": "bajista (media de 200 días: 2.235 $, a un +29.8 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        }
-      ]
-    },
-    {
-      "t": "2026-11-23T06:00:28+00:00",
       "trading": true,
       "items": [
         {
