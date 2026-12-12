@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-11",
-  "day_start_equity": 26.536,
+  "day": "2026-12-12",
+  "day_start_equity": 26.5429,
   "initial_equity": 23.3928,
   "halted_today": false,
   "last_candle": {
-    "PF_XBTUSD": 1796860800000,
-    "PF_ETHUSD": 1796860800000
+    "PF_XBTUSD": 1796947200000,
+    "PF_ETHUSD": 1796947200000
   },
   "open": {},
   "handled_close_all": 1796601441353,
@@ -53,8 +53,32 @@
   ],
   "env": "live",
   "leverage_set": true,
-  "last_equity": 26.5306,
+  "last_equity": 26.5429,
   "runs": [
+    {
+      "t": "2026-12-12T09:18:54+00:00",
+      "trading": true,
+      "items": [
+        {
+          "symbol": "BTC",
+          "price": 46926.0,
+          "trend": "bajista (media de 200 días: 71.224 $, a un +51.8 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (40777 – 64532)"
+        },
+        {
+          "symbol": "ETH",
+          "price": 1448.5,
+          "trend": "bajista (media de 200 días: 2.131 $, a un +47.1 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (1242 – 1844)"
+        }
+      ]
+    },
     {
       "t": "2026-12-11T17:55:20+00:00",
       "trading": true,
@@ -1161,30 +1185,6 @@
     },
     {
       "t": "2026-11-23T10:53:47+00:00",
-      "trading": true,
-      "items": [
-        {
-          "symbol": "BTC",
-          "price": 61169.0,
-          "trend": "bajista (media de 200 días: 74.574 $, a un +21.9 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        },
-        {
-          "symbol": "ETH",
-          "price": 1721.3,
-          "trend": "bajista (media de 200 días: 2.235 $, a un +29.8 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        }
-      ]
-    },
-    {
-      "t": "2026-11-23T10:34:47+00:00",
       "trading": true,
       "items": [
         {
