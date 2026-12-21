@@ -53,8 +53,32 @@
   ],
   "env": "live",
   "leverage_set": true,
-  "last_equity": 26.4311,
+  "last_equity": 26.42,
   "runs": [
+    {
+      "t": "2026-12-21T21:36:41+00:00",
+      "trading": true,
+      "items": [
+        {
+          "symbol": "BTC",
+          "price": 46408.0,
+          "trend": "bajista (media de 200 días: 68.802 $, a un +48.3 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
+        },
+        {
+          "symbol": "ETH",
+          "price": 1540.5,
+          "trend": "bajista (media de 200 días: 2.059 $, a un +33.7 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
+        }
+      ]
+    },
     {
       "t": "2026-12-21T12:50:11+00:00",
       "trading": true,
@@ -1161,30 +1185,6 @@
     },
     {
       "t": "2026-12-05T18:52:47+00:00",
-      "trading": true,
-      "items": [
-        {
-          "symbol": "BTC",
-          "price": 45409.0,
-          "trend": "bajista (media de 200 días: 72.806 $, a un +60.3 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        },
-        {
-          "symbol": "ETH",
-          "price": 1413.0,
-          "trend": "bajista (media de 200 días: 2.172 $, a un +53.7 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        }
-      ]
-    },
-    {
-      "t": "2026-12-05T10:27:39+00:00",
       "trading": true,
       "items": [
         {
