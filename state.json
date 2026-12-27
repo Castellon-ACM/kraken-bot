@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-26",
-  "day_start_equity": 26.4699,
+  "day": "2026-12-27",
+  "day_start_equity": 26.4628,
   "initial_equity": 23.3928,
   "halted_today": false,
   "last_candle": {
-    "PF_XBTUSD": 1798156800000,
-    "PF_ETHUSD": 1798156800000
+    "PF_XBTUSD": 1798243200000,
+    "PF_ETHUSD": 1798243200000
   },
   "open": {},
   "handled_close_all": 1796601441353,
@@ -53,8 +53,32 @@
   ],
   "env": "live",
   "leverage_set": true,
-  "last_equity": 26.4685,
+  "last_equity": 26.4628,
   "runs": [
+    {
+      "t": "2026-12-27T02:45:10+00:00",
+      "trading": true,
+      "items": [
+        {
+          "symbol": "BTC",
+          "price": 49305.0,
+          "trend": "bajista (media de 200 días: 67.178 $, a un +36.3 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (42459 – 54800)"
+        },
+        {
+          "symbol": "ETH",
+          "price": 1577.9,
+          "trend": "bajista (media de 200 días: 2.005 $, a un +27.1 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (1302 – 1625)"
+        }
+      ]
+    },
     {
       "t": "2026-12-26T23:29:58+00:00",
       "trading": true,
@@ -1176,30 +1200,6 @@
           "symbol": "ETH",
           "price": 1379.3,
           "trend": "bajista (media de 200 días: 2.091 $, a un +51.6 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (1242 – 1753)"
-        }
-      ]
-    },
-    {
-      "t": "2026-12-15T16:57:37+00:00",
-      "trading": true,
-      "items": [
-        {
-          "symbol": "BTC",
-          "price": 45703.0,
-          "trend": "bajista (media de 200 días: 70.255 $, a un +53.7 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Sin señal: el precio sigue dentro del rango de 20 días (40777 – 62145)"
-        },
-        {
-          "symbol": "ETH",
-          "price": 1383.3,
-          "trend": "bajista (media de 200 días: 2.096 $, a un +51.5 %)",
           "regime": "diario",
           "adx": null,
           "rsi": null,
