@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:28:33+00:00",
+  "updated": "2027-01-01T20:19:38+00:00",
   "env": "live",
   "active": true,
   "trading": true,
@@ -52,6 +52,30 @@
     }
   ],
   "runs": [
+    {
+      "t": "2027-01-01T20:19:37+00:00",
+      "trading": true,
+      "items": [
+        {
+          "symbol": "BTC",
+          "price": 49322.0,
+          "trend": "bajista (media de 200 días: 66.064 $, a un +33.9 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
+        },
+        {
+          "symbol": "ETH",
+          "price": 1597.7,
+          "trend": "bajista (media de 200 días: 1.977 $, a un +23.7 %)",
+          "regime": "diario",
+          "adx": null,
+          "rsi": null,
+          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
+        }
+      ]
+    },
     {
       "t": "2027-01-01T12:28:33+00:00",
       "trading": true,
@@ -1158,30 +1182,6 @@
     },
     {
       "t": "2026-12-20T17:06:34+00:00",
-      "trading": true,
-      "items": [
-        {
-          "symbol": "BTC",
-          "price": 47041.0,
-          "trend": "bajista (media de 200 días: 68.964 $, a un +46.6 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        },
-        {
-          "symbol": "ETH",
-          "price": 1563.0,
-          "trend": "bajista (media de 200 días: 2.060 $, a un +31.8 %)",
-          "regime": "diario",
-          "adx": null,
-          "rsi": null,
-          "decision": "Vela diaria ya analizada. La próxima decisión será al cierre del día (las 02:00 en España en horario de verano)."
-        }
-      ]
-    },
-    {
-      "t": "2026-12-20T11:54:22+00:00",
       "trading": true,
       "items": [
         {
